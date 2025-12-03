@@ -1,0 +1,134 @@
+[
+  {
+    "itemId": 1,
+    "title": "화이트 티셔츠",
+    "price": 19900.00,
+    "discountPercent": 10.00,
+    "color": "white",
+    "size": "L",
+    "image": "/images/items/white-tshirt.png",
+    "brand": "MUSE",
+    "stock": 50
+  },
+  {
+    "itemId": 2,
+    "title": "블랙 후드티",
+    "price": 39900.00,
+    "discountPercent": 0.00,
+    "color": "black",
+    "size": "M",
+    "image": "/images/items/black-hoodie.png",
+    "brand": "MUSE",
+    "stock": 20
+  },
+  {
+    "itemId": 3,
+    "title": "데님 팬츠",
+    "price": 49900.00,
+    "discountPercent": 5.00,
+    "color": "blue",
+    "size": "32",
+    "image": "/images/items/denim-32.png",
+    "brand": "MUSE",
+    "stock": 30
+  },
+  {
+    "itemId": 4,
+    "title": "레귤러 핏 셔츠",
+    "price": 59000.00,
+    "discountPercent": 15.00,
+    "color": "navy",
+    "size": "M",
+    "image": "/images/items/regular-fit-shirt-M.png",
+    "brand": "MUSE",
+    "stock": 45
+  },
+  {
+    "itemId": 5,
+    "title": "브이넥 가디건",
+    "price": 75000.00,
+    "discountPercent": 0.00,
+    "color": "beige",
+    "size": "S",
+    "image": "/images/items/vneck-cardigan-S.png",
+    "brand": "MUSE",
+    "stock": 15
+  },
+  {
+    "itemId": 6,
+    "title": "스트라이프 니트",
+    "price": 62900.00,
+    "discountPercent": 0.00,
+    "color": "red",
+    "size": "L",
+    "image": "/images/items/stripe-knit-L.png",
+    "brand": "MUSE",
+    "stock": 60
+  },
+  {
+    "itemId": 7,
+    "title": "슬림핏 슬랙스",
+    "price": 52000.00,
+    "discountPercent": 20.00,
+    "color": "gray",
+    "size": "30",
+    "image": "/images/items/slim-slacks-30.png",
+    "brand": "MUSE",
+    "stock": 25
+  },
+  {
+    "itemId": 8,
+    "title": "숏패딩 블랙",
+    "price": 129000.00,
+    "discountPercent": 5.00,
+    "color": "black",
+    "size": "XL",
+    "image": "/images/items/short-padding-XL.png",
+    "brand": "MUSE",
+    "stock": 10
+  },
+  {
+    "itemId": 9,
+    "title": "오버핏 맨투맨",
+    "price": 35000.00,
+    "discountPercent": 10.00,
+    "color": "green",
+    "size": "Free",
+    "image": "/images/items/oversize-sweatshirt.png",
+    "brand": "MUSE",
+    "stock": 70
+  },
+  {
+    "itemId": 10,
+    "title": "코튼 미니 스커트",
+    "price": 25900.00,
+    "discountPercent": 0.00,
+    "color": "white",
+    "size": "S",
+    "image": "/images/items/mini-skirt-S.png",
+    "brand": "MUSE",
+    "stock": 40
+  },
+  {
+    "itemId": 11,
+    "title": "스퀘어 토 뮬",
+    "price": 88000.00,
+    "discountPercent": 10.00,
+    "color": "black",
+    "size": "245",
+    "image": "/images/items/square-mules-245.png",
+    "brand": "MUSE",
+    "stock": 18
+  },
+  {
+    "itemId": 12,
+    "title": "린넨 반팔 셔츠",
+    "price": 44900.00,
+    "discountPercent": 25.00,
+    "color": "skyblue",
+    "size": "L",
+    "image": "/images/items/linen-shirt-L.png",
+    "brand": "MUSE",
+    "stock": 35
+  }
+]

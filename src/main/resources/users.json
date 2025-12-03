@@ -1,0 +1,57 @@
+[
+  {
+    "userId": 1,
+    "username": "wein",
+    "password": "$2a$10$encoded-password",
+    "email": "wein@example.com",
+    "addr": "서울시 강남구 테헤란로 123",
+    "addrDetail": "101동 1001호",
+    "zipCode": "06234",
+    "phone": "010-1111-2222",
+    "role": "USER"
+  },
+  {
+    "userId": 2,
+    "username": "admin",
+    "password": "$2a$10$encoded-admin",
+    "email": "admin@example.com",
+    "addr": "서울시 중구 세종대로 1",
+    "addrDetail": "관리자실",
+    "zipCode": "04524",
+    "phone": "010-9999-8888",
+    "role": "ADMIN"
+  },
+  {
+    "userId": 3,
+    "username": "cheolsu",
+    "password": "$2a$10$encoded-cheolsu",
+    "email": "cheolsu@example.com",
+    "addr": "부산광역시 해운대구 센텀중앙로 55",
+    "addrDetail": "A동 505호",
+    "zipCode": "48058",
+    "phone": "010-3333-4444",
+    "role": "USER"
+  },
+  {
+    "userId": 4,
+    "username": "yuri",
+    "password": "$2a$10$encoded-yuri",
+    "email": "yuri@test.com",
+    "addr": "경기도 성남시 분당구 판교역로 235",
+    "addrDetail": "오피스텔 801호",
+    "zipCode": "13494",
+    "phone": "010-5555-6666",
+    "role": "USER"
+  },
+  {
+    "userId": 5,
+    "username": "minho",
+    "password": "$2a$10$encoded-minho",
+    "email": "minho@domain.co.kr",
+    "addr": "인천광역시 연수구 송도과학로 16",
+    "addrDetail": "302동 1501호",
+    "zipCode": "21984",
+    "phone": "010-7777-8888",
+    "role": "USER"
+  }
+]

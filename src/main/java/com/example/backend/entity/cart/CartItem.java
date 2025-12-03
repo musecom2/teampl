@@ -2,18 +2,16 @@ package com.example.backend.entity.cart;
 
 import com.example.backend.entity.item.Item;
 import com.example.backend.entity.utility.BaseEntity;
-
 import jakarta.persistence.*;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 import lombok.Setter;
-import lombok.AccessLevel;
+
+import java.math.BigDecimal;
 
 @Entity
-@Table(name = "cart_item")
 @Getter
 @Setter
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@Table(name = "cart_item")
 public class CartItem extends BaseEntity {
 
     @Id
@@ -30,16 +28,23 @@ public class CartItem extends BaseEntity {
     private Item item;
 
     @Column(nullable = false)
-    private Integer quantity;
+    private int quantity;
 
-    // 장바구니에 담을 때 사용할 생성자/팩토리 메서드
-    public CartItem(Cart cart, Item item, Integer quantity) {
-        this.cart = cart;
-        this.item = item;
-        this.quantity = quantity;
-    }
+    @Column(nullable = false, precision = 10, scale = 2)
+    private BigDecimal price; // snapshot 가격
 
-    public void changeQuantity(Integer quantity) {
-        this.quantity = quantity;
+    @Column(precision = 5, scale = 2)
+    private BigDecimal discountPercent;
+
+    @Column(name = "line_total", nullable = false, precision = 10, scale = 2)
+    private BigDecimal lineTotal;
+
+    public void calculateLineTotal() {
+        BigDecimal discountRate = (discountPercent == null)
+                ? BigDecimal.ONE
+                : BigDecimal.ONE.subtract(discountPercent.divide(BigDecimal.valueOf(100)));
+
+        this.lineTotal = price.multiply(discountRate)
+                .multiply(BigDecimal.valueOf(quantity));
     }
 }
